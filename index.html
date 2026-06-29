@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Luan Junior Pazinato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="sobre">
+        <h1>Me chamo Luan Junior Pazinato!</h1>
+
+        <p>Sou encarregado de açougue e estou cursando Engenharia de Software. Sou uma pessoa curiosa e bastante autodidata — quando tenho um problema na frente, prefiro resolver com as próprias mãos a depender de terceiros.</p><br><br>
+
+        <p>Isso aparece tanto no trabalho quanto fora dele: faço manutenção do meu próprio computador e celular — formatação, limpeza interna, troca de peças, tudo por conta própria. Tenho interesse em programação e automação, áreas que complementam bem o curso que estou fazendo e que já começo a explorar na prática.</p><br><br>
+
+        <p>Nas horas livres, gosto de jogar, ouvir música e pescar — atividades bem diferentes entre si, mas que refletem um perfil eclético e que sabe equilibrar o técnico com o descanso.</p>
+    </section>
+
+    <section id="formacao">
+        <h2>Minha Formação</h2><br><br>
+        <ul>
+            <li><strong>Ensino medio:</strong> Completo por CEEJA.</li><br>
+            <li><strong>Ensino Superior:</strong> Cursando BACHARELADO EM ENGENHARIA DE SOFTWARE na UNINTER.</li><br>
+            <li><strong>Cursos Extras:</strong> Curso de Lógica de Programação, Curso de HTML e CSS realizados no curso em video.</li><br>
+            <li><strong>Idiomas:</strong> Português, Inglês Básico.</li>
+        </ul>
+    </section>
+
+    <section id="portfolio">
+        <h2>Meu Portfólio</h2>
+        <p>Clique nas imagens para expandir meus trabalhos:</p>
+        <div class="projetos">
+            <img src="img/MER - Rede de hoteis.drawio.png" class="img-projeto" alt="Projeto 1 - MER">
+            <img src="img/LPA.png" class="img-projeto" alt="Projeto 2 - LPA">
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="usuario@dominio.com">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..."></textarea>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <div id="meuModal" class="modal">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="imagemModal">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
